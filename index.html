@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Q4 Drill 1</title>
+</head>
+<body>
+
+	<input type="number" id="grd1" placeholder="Input kilowatt per hour"><br><br>
+	<input type="number" id="grd2" placeholder="Input kilowatt per hour"><br><br>
+	<input type="number" id="grd3" placeholder="Input kilowatt per hour"><br><br>
+	<input type="number" id="grd4" placeholder="Input kilowatt per hour"><br><br>
+	<input type="number" id="grd5" placeholder="Input kilowatt per hour"><br><br>
+	<button onclick="calculate()">COMPUTE</button>
+
+	<script>
+	 function calculate() {
+	 	let sub1 = parseFloat(document.getElementsByTagName('grd1')).value;
+		let sub2 = parseFloat(document.getElementsByTagName('grd2')).value;
+		let sub3 = parseFloat(document.getElementsByTagName('grd3')).value;
+		let sub4 = parseFloat(document.getElementsByTagName('grd4')).value;
+		let sub5 = parseFloat(document.getElementsByTagName('grd5')).value;
+
+		let avgKwh = (sub1 + sub2 + sub3 + sub4 + sub5)/5
+
+		if (avgKwh >= 500) {
+		document.write("Average is:"+ avgKwh + "<br>" + "Very High Consumption")
+
+		} else if (avgKwh <= 499) {
+		document.write("Average is:"+ avgKwh + "<br>" + "High Consumption!")
+
+		} else if (avgKwh <= 399){
+		document.write("Average is:"+ avgKwh + "<br>" + "Average Consumption!")
+
+		} else if (avgKwh <= 299){
+		document.write("Average is:"+ avgKwh + "<br>" + "Low Consumption!")
+
+		} else if (avgKwh<=100) {
+		document.write("Average is:"+ avgKwh + "<br>" + "Lifeline Consumer!")
+		}
+	</script>
+
+</body>
+</html>
